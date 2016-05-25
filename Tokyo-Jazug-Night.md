@@ -4,10 +4,16 @@
 Jazugのゆるふわっとした勉強会にしていきますので、しゃべりたい！って人も募集しています。
 当日、飛び入りLTも歓迎～♪
 
+# 募集中
+
+* 2016/6/16 [第2回 Tokyo Jazug Night](https://jazug.doorkeeper.jp/events/45265)
+    * Azure Fabric Service / Actor ( 近江 - Microsoft MVP for Azure)
+    * Azure&Xamarin (Microsoft エバンジェリスト 千代田まどか)
+
 # 開催予定
 
 # 開催済み
 
-* [第1回 Tokyo Jazug Night](https://jazug.doorkeeper.jp/events/44447)
+* 2016/5/18 [第1回 Tokyo Jazug Night](https://jazug.doorkeeper.jp/events/44447)
     * Azure Fabric Service ( 近江さん - Azure MVP )
-    * Azure DocumentDB protocol support for MongoDB
+    * Azure DocumentDB protocol support for MongoDB( れいさにゃん - Azure MVP )
